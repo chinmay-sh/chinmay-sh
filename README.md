@@ -34,7 +34,7 @@
 pie showData
     title Propulsion mix (repos by primary language)
     "Jupyter Notebook" : 14
-    "Python" : 7
+    "Python" : 8
     "TypeScript" : 4
     "Java" : 3
     "JavaScript" : 2
