@@ -36,7 +36,7 @@ pie showData
     "Jupyter Notebook" : 14
     "Python" : 8
     "TypeScript" : 5
-    "Java" : 3
+    "Java" : 4
     "JavaScript" : 2
     "MATLAB" : 1
 ```
